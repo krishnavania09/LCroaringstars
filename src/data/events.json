@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Annual Fundraising Gala",
+    "date": "2025-11-20",
+    "location": "Community Hall, City Center",
+    "description": "Celebrate our achievements and support club projects."
+  },
+  {
+    "id": 2,
+    "title": "Tree Plantation Drive",
+    "date": "2025-12-05",
+    "location": "City Park",
+    "description": "Join us to make our city greener."
+  },
+  {
+    "id": 3,
+    "title": "Health Awareness Camp",
+    "date": "2026-01-15",
+    "location": "Local Clinic",
+    "description": "Free checkups and health education."
+  }
+]
